@@ -1,0 +1,311 @@
+/*index*/
+body.index {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(to right, #e0eafc, #cfdef3);
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+    color: #333;
+}
+
+body.index h1 {
+    margin-top: 60px;
+    font-size: 2.5rem;
+    color: #2c3e50;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+.index .menu-acceuil {
+    margin-top: 40px;
+    background-color: #ffffffcc;
+    padding: 30px 40px;
+    border-radius: 10px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+    transition: transform 0.3s ease;
+}
+
+.index .menu-acceuil:hover {
+    transform: scale(1.02);
+}
+
+.index .menu-acceuil ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.index .menu-acceuil li {
+    margin: 15px 0;
+}
+
+.index .menu-acceuil a {
+    text-decoration: none;
+    font-size: 1.2rem;
+    color: #2980b9;
+    transition: color 0.3s ease, padding-left 0.3s ease;
+    position: relative;
+}
+
+.index .menu-acceuil a::before {
+    content: '→ ';
+    color: #3498db;
+    position: absolute;
+    left: -25px;
+    opacity: 0;
+    transition: opacity 0.3s ease, left 0.3s ease;
+}
+
+.index .menu-acceuil a:hover {
+    color: #1abc9c;
+    padding-left: 10px;
+}
+
+.index .menu-acceuil a:hover::before {
+    opacity: 1;
+    left: 0;
+}
+/*student*/
+body.students {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(to right, #fdfbfb, #ebedee);
+    margin: 0;
+    padding: 20px;
+    color: #2c3e50;
+}
+
+body.students a {
+    display: inline-block;
+    margin-bottom: 20px;
+    color: #3498db;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1rem;
+}
+
+body.students a:hover {
+    text-decoration: underline;
+}
+
+#content {
+    margin-bottom: 20px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    color: #27ae60;
+}
+
+#section_création {
+    background-color: #ffffffee;
+    padding: 20px 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    margin-bottom: 30px;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+#création input[type="text"] {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 1rem;
+}
+
+#création button {
+    padding: 10px 15px;
+    margin-right: 10px;
+    border: none;
+    border-radius: 5px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+#créer {
+    background-color: #2980b9;
+    color: white;
+}
+
+#créer:hover {
+    background-color: #1c5980;
+}
+
+#vider {
+    background-color: #e74c3c;
+    color: white;
+}
+
+#vider:hover {
+    background-color: #c0392b;
+}
+
+#section_tableau {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.student {
+    background-color: #ecf0f1;
+    padding: 15px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: background-color 0.3s;
+}
+
+.student:hover {
+    background-color: #dfe6e9;
+}
+
+.student button {
+    margin-left: 10px;
+    padding: 6px 10px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 0.9rem;
+}
+
+.student .delete {
+    background-color: #e74c3c;
+    color: white;
+}
+
+.student .delete:hover {
+    background-color: #c0392b;
+}
+
+.student .update {
+    background-color: #27ae60;
+    color: white;
+}
+
+.student .update:hover {
+    background-color: #1e8449;
+}
+/*groups*/
+body.groups {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f9;
+    padding: 20px;
+}
+
+body.groups h1 {
+    color: #333;
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+
+body.groups a {
+    display: block;
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 1.2rem;
+    color: #007BFF;
+    text-decoration: none;
+}
+
+body.groups a:hover {
+    text-decoration: underline;
+}
+
+body.groups #info_student {
+    padding: 20px;
+    margin-bottom: 20px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+body.groups #group_selection {
+    margin-bottom: 20px;
+}
+
+body.groups #group_selection button {
+    margin: 5px;
+    padding: 10px 15px;
+    font-size: 1rem;
+    background-color: #007BFF;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+body.groups #group_selection button:hover {
+    background-color: #0056b3;
+}
+
+body.groups #list_groupe {
+    margin-top: 30px;
+}
+
+body.groups #list_groupe h2 {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+}
+
+body.groups #list_groupe .student {
+    background-color: #fff;
+    padding: 15px;
+    margin: 10px 0;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+body.groups #list_groupe .student button {
+    margin-left: 10px;
+    padding: 5px 10px;
+    font-size: 0.9rem;
+    background-color: #FF4136;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+body.groups #list_groupe .student button:hover {
+    background-color: #e0291b;
+}
+
+body.groups #list_groupe h2 {
+    color: #e0291b;
+}
+
+body.groups #list_groupe .student .assign_button button {
+    margin: 5px;
+    padding: 8px 12px;
+    font-size: 0.9rem;
+    background-color: #28a745;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+body.groups #list_groupe .student .assign_button button:hover {
+    background-color: #218838;
+}
+
+body.groups #content {
+    margin-top: 20px;
+    padding: 15px;
+    background-color: #f8d7da;
+    color: #721c24;
+    border: 1px solid #f5c6cb;
+    border-radius: 5px;
+    display: inline-block;
+}
